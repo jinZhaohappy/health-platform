@@ -1,0 +1,279 @@
+🔐 认证状态变化: {was: true, now: true, shouldConnect: true}
+useDashboardData.ts:397 🚀 开始获取初始数据...
+AdminDashboard.tsx:53 AdminDashboard Debug: {user: 'admin@example.com', isAuthenticated: true, mapLoaded: false, mapError: false, wsStatus: 'disconnected', …}
+AdminDashboard.tsx:155 WebSocket状态变化: disconnected isConnected: false
+AdminDashboard.tsx:176 WebSocket连接状态: disconnected
+useWebSocket.ts:241 WebSocket connection to 'ws://localhost:3000/ws/dashboard?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJhZG1pbkBleGFtcGxlLmNvbSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc1NjcxMzA4MCwiZXhwIjoxNzU2NzEzOTgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo' failed: WebSocket is closed before the connection is established.
+(anonymous) @ useWebSocket.ts:241
+(anonymous) @ useWebSocket.ts:259
+react_stack_bottom_frame @ react-dom_client.js?v=1d1ce612:17492
+runWithFiberInDEV @ react-dom_client.js?v=1d1ce612:1485
+commitHookEffectListUnmount @ react-dom_client.js?v=1d1ce612:8502
+commitHookPassiveUnmountEffects @ react-dom_client.js?v=1d1ce612:8521
+disconnectPassiveEffect @ react-dom_client.js?v=1d1ce612:10210
+recursivelyTraverseDisconnectPassiveEffects @ react-dom_client.js?v=1d1ce612:10203
+disconnectPassiveEffect @ react-dom_client.js?v=1d1ce612:10215
+doubleInvokeEffectsOnFiber @ react-dom_client.js?v=1d1ce612:11461
+runWithFiberInDEV @ react-dom_client.js?v=1d1ce612:1485
+recursivelyTraverseAndDoubleInvokeEffectsInDEV @ react-dom_client.js?v=1d1ce612:11432
+recursivelyTraverseAndDoubleInvokeEffectsInDEV @ react-dom_client.js?v=1d1ce612:11438
+recursivelyTraverseAndDoubleInvokeEffectsInDEV @ react-dom_client.js?v=1d1ce612:11438
+recursivelyTraverseAndDoubleInvokeEffectsInDEV @ react-dom_client.js?v=1d1ce612:11438
+recursivelyTraverseAndDoubleInvokeEffectsInDEV @ react-dom_client.js?v=1d1ce612:11438
+recursivelyTraverseAndDoubleInvokeEffectsInDEV @ react-dom_client.js?v=1d1ce612:11438
+recursivelyTraverseAndDoubleInvokeEffectsInDEV @ react-dom_client.js?v=1d1ce612:11438
+recursivelyTraverseAndDoubleInvokeEffectsInDEV @ react-dom_client.js?v=1d1ce612:11438
+recursivelyTraverseAndDoubleInvokeEffectsInDEV @ react-dom_client.js?v=1d1ce612:11438
+recursivelyTraverseAndDoubleInvokeEffectsInDEV @ react-dom_client.js?v=1d1ce612:11438
+recursivelyTraverseAndDoubleInvokeEffectsInDEV @ react-dom_client.js?v=1d1ce612:11438
+recursivelyTraverseAndDoubleInvokeEffectsInDEV @ react-dom_client.js?v=1d1ce612:11438
+commitDoubleInvokeEffectsInDEV @ react-dom_client.js?v=1d1ce612:11469
+flushPassiveEffects @ react-dom_client.js?v=1d1ce612:11309
+(anonymous) @ react-dom_client.js?v=1d1ce612:11060
+performWorkUntilDeadline @ react-dom_client.js?v=1d1ce612:36
+<AdminDashboard>
+exports.jsxDEV @ react_jsx-dev-runtime.js?v=1d1ce612:250
+App @ App.tsx:37
+react_stack_bottom_frame @ react-dom_client.js?v=1d1ce612:17424
+renderWithHooksAgain @ react-dom_client.js?v=1d1ce612:4281
+renderWithHooks @ react-dom_client.js?v=1d1ce612:4217
+updateFunctionComponent @ react-dom_client.js?v=1d1ce612:6619
+beginWork @ react-dom_client.js?v=1d1ce612:7654
+runWithFiberInDEV @ react-dom_client.js?v=1d1ce612:1485
+performUnitOfWork @ react-dom_client.js?v=1d1ce612:10868
+workLoopSync @ react-dom_client.js?v=1d1ce612:10728
+renderRootSync @ react-dom_client.js?v=1d1ce612:10711
+performWorkOnRoot @ react-dom_client.js?v=1d1ce612:10330
+performWorkOnRootViaSchedulerTask @ react-dom_client.js?v=1d1ce612:11623
+performWorkUntilDeadline @ react-dom_client.js?v=1d1ce612:36
+<App>
+exports.jsxDEV @ react_jsx-dev-runtime.js?v=1d1ce612:250
+(anonymous) @ main.tsx:8
+useAuthWebSocket.ts:63 🧹 useAuthWebSocket卸载，清理WebSocket
+useDashboardData.ts:449 🧹 useDashboardData组件卸载，清理WebSocket连接
+OptimizedChart.tsx:200 图表 RegionUsers 渲染耗时: 176ms
+OptimizedChart.tsx:200 图表 AgeRisk 渲染耗时: 188ms
+OptimizedChart.tsx:200 图表 RegionRisk 渲染耗时: 198ms
+OptimizedChart.tsx:200 图表 RiskDistribution 渲染耗时: 210ms
+useAuthWebSocket.ts:45 🔐 认证状态变化: {was: true, now: true, shouldConnect: true}
+useDashboardData.ts:397 🚀 开始获取初始数据...
+AdminDashboard.tsx:53 AdminDashboard Debug: {user: 'admin@example.com', isAuthenticated: true, mapLoaded: false, mapError: false, wsStatus: 'disconnected', …}
+AdminDashboard.tsx:155 WebSocket状态变化: disconnected isConnected: false
+AdminDashboard.tsx:176 WebSocket连接状态: disconnected
+axios.ts:19 🔍 Axios请求拦截器: {url: '/api/dashboard', method: 'get', baseURL: 'http://localhost:3000', fullURL: 'http://localhost:3000/api/dashboard', hasToken: true, …}
+axios.ts:19 🔍 Axios请求拦截器: {url: '/api/dashboard', method: 'get', baseURL: 'http://localhost:3000', fullURL: 'http://localhost:3000/api/dashboard', hasToken: true, …}
+useWebSocket.ts:191 WebSocket 错误: Event {isTrusted: true, type: 'error', target: WebSocket, currentTarget: WebSocket, eventPhase: 2, …}
+overrideMethod @ hook.js:608
+wsRef.current.onerror @ useWebSocket.ts:191
+useDashboardData.ts:321 ❌ WebSocket 连接错误: Event {isTrusted: true, type: 'error', target: WebSocket, currentTarget: WebSocket, eventPhase: 2, …}
+overrideMethod @ hook.js:608
+(anonymous) @ useDashboardData.ts:321
+wsRef.current.onerror @ useWebSocket.ts:194
+useWebSocket.ts:160 WebSocket 连接已关闭 1006 
+useWebSocket.ts:174 准备重连，第 1 次尝试（关闭代码：1006）
+useDashboardData.ts:27 🔍 获取token详情: {exists: true, value: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwid…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', length: 199, isUndefinedString: false, isNull: false}
+useDashboardData.ts:45 ✅ WebSocket URL with token: ws://localhost:3000/ws/dashboard?token=TOKEN_HIDDEN
+useDashboardData.ts:131 WebSocket配置（带token）: {url: 'ws://localhost:3000/ws/dashboard?token=eyJhbGciOiJ…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', reconnect: true, reconnectInterval: 3000, maxReconnectAttempts: 5, heartbeatInterval: 30000}
+useDashboardData.ts:27 🔍 获取token详情: {exists: true, value: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwid…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', length: 199, isUndefinedString: false, isNull: false}
+useDashboardData.ts:45 ✅ WebSocket URL with token: ws://localhost:3000/ws/dashboard?token=TOKEN_HIDDEN
+useDashboardData.ts:131 WebSocket配置（带token）: {url: 'ws://localhost:3000/ws/dashboard?token=eyJhbGciOiJ…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', reconnect: true, reconnectInterval: 3000, maxReconnectAttempts: 5, heartbeatInterval: 30000}
+useAuthWebSocket.ts:25 🔐 useAuthWebSocket状态: {isAuthenticated: true, hasToken: true, hasValidToken: true, tokenValue: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwid…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', shouldConnect: true, …}
+useDashboardData.ts:27 🔍 获取token详情: {exists: true, value: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwid…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', length: 199, isUndefinedString: false, isNull: false}
+useDashboardData.ts:45 ✅ WebSocket URL with token: ws://localhost:3000/ws/dashboard?token=TOKEN_HIDDEN
+useDashboardData.ts:131 WebSocket配置（带token）: {url: 'ws://localhost:3000/ws/dashboard?token=eyJhbGciOiJ…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', reconnect: true, reconnectInterval: 3000, maxReconnectAttempts: 5, heartbeatInterval: 30000}
+useAuthWebSocket.ts:25 🔐 useAuthWebSocket状态: {isAuthenticated: true, hasToken: true, hasValidToken: true, tokenValue: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwid…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', shouldConnect: true, …}
+Navigation.tsx:33 🔍 Navigation组件用户信息: {isAuthenticated: true, user: {…}, username: 'admin@example.com', role: 'admin', id: 1, …}
+Navigation.tsx:33 🔍 Navigation组件用户信息: {isAuthenticated: true, user: {…}, username: 'admin@example.com', role: 'admin', id: 1, …}
+useAuthWebSocket.ts:63 🧹 useAuthWebSocket卸载，清理WebSocket
+useWebSocket.ts:241 WebSocket connection to 'ws://localhost:3000/ws/dashboard?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJhZG1pbkBleGFtcGxlLmNvbSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc1NjcxMzA4MCwiZXhwIjoxNzU2NzEzOTgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo' failed: WebSocket is closed before the connection is established.
+(anonymous) @ useWebSocket.ts:241
+(anonymous) @ useAuthWebSocket.ts:64
+react_stack_bottom_frame @ react-dom_client.js?v=1d1ce612:17492
+runWithFiberInDEV @ react-dom_client.js?v=1d1ce612:1485
+commitHookEffectListUnmount @ react-dom_client.js?v=1d1ce612:8502
+commitHookPassiveUnmountEffects @ react-dom_client.js?v=1d1ce612:8521
+commitPassiveUnmountOnFiber @ react-dom_client.js?v=1d1ce612:10164
+recursivelyTraversePassiveUnmountEffects @ react-dom_client.js?v=1d1ce612:10156
+commitPassiveUnmountOnFiber @ react-dom_client.js?v=1d1ce612:10163
+recursivelyTraversePassiveUnmountEffects @ react-dom_client.js?v=1d1ce612:10156
+commitPassiveUnmountOnFiber @ react-dom_client.js?v=1d1ce612:10185
+recursivelyTraversePassiveUnmountEffects @ react-dom_client.js?v=1d1ce612:10156
+commitPassiveUnmountOnFiber @ react-dom_client.js?v=1d1ce612:10163
+recursivelyTraversePassiveUnmountEffects @ react-dom_client.js?v=1d1ce612:10156
+commitPassiveUnmountOnFiber @ react-dom_client.js?v=1d1ce612:10163
+recursivelyTraversePassiveUnmountEffects @ react-dom_client.js?v=1d1ce612:10156
+commitPassiveUnmountOnFiber @ react-dom_client.js?v=1d1ce612:10185
+recursivelyTraversePassiveUnmountEffects @ react-dom_client.js?v=1d1ce612:10156
+commitPassiveUnmountOnFiber @ react-dom_client.js?v=1d1ce612:10185
+recursivelyTraversePassiveUnmountEffects @ react-dom_client.js?v=1d1ce612:10156
+commitPassiveUnmountOnFiber @ react-dom_client.js?v=1d1ce612:10163
+recursivelyTraversePassiveUnmountEffects @ react-dom_client.js?v=1d1ce612:10156
+commitPassiveUnmountOnFiber @ react-dom_client.js?v=1d1ce612:10163
+recursivelyTraversePassiveUnmountEffects @ react-dom_client.js?v=1d1ce612:10156
+commitPassiveUnmountOnFiber @ react-dom_client.js?v=1d1ce612:10185
+recursivelyTraversePassiveUnmountEffects @ react-dom_client.js?v=1d1ce612:10156
+commitPassiveUnmountOnFiber @ react-dom_client.js?v=1d1ce612:10163
+recursivelyTraversePassiveUnmountEffects @ react-dom_client.js?v=1d1ce612:10156
+commitPassiveUnmountOnFiber @ react-dom_client.js?v=1d1ce612:10163
+recursivelyTraversePassiveUnmountEffects @ react-dom_client.js?v=1d1ce612:10156
+commitPassiveUnmountOnFiber @ react-dom_client.js?v=1d1ce612:10185
+recursivelyTraversePassiveUnmountEffects @ react-dom_client.js?v=1d1ce612:10156
+commitPassiveUnmountOnFiber @ react-dom_client.js?v=1d1ce612:10172
+flushPassiveEffects @ react-dom_client.js?v=1d1ce612:11301
+flushPendingEffects @ react-dom_client.js?v=1d1ce612:11276
+flushSpawnedWork @ react-dom_client.js?v=1d1ce612:11250
+commitRoot @ react-dom_client.js?v=1d1ce612:11081
+commitRootWhenReady @ react-dom_client.js?v=1d1ce612:10512
+performWorkOnRoot @ react-dom_client.js?v=1d1ce612:10457
+performSyncWorkOnRoot @ react-dom_client.js?v=1d1ce612:11635
+flushSyncWorkAcrossRoots_impl @ react-dom_client.js?v=1d1ce612:11536
+processRootScheduleInMicrotask @ react-dom_client.js?v=1d1ce612:11558
+(anonymous) @ react-dom_client.js?v=1d1ce612:11649
+<AdminDashboard>
+exports.jsxDEV @ react_jsx-dev-runtime.js?v=1d1ce612:250
+App @ App.tsx:37
+react_stack_bottom_frame @ react-dom_client.js?v=1d1ce612:17424
+renderWithHooksAgain @ react-dom_client.js?v=1d1ce612:4281
+renderWithHooks @ react-dom_client.js?v=1d1ce612:4217
+updateFunctionComponent @ react-dom_client.js?v=1d1ce612:6619
+beginWork @ react-dom_client.js?v=1d1ce612:7654
+runWithFiberInDEV @ react-dom_client.js?v=1d1ce612:1485
+performUnitOfWork @ react-dom_client.js?v=1d1ce612:10868
+workLoopSync @ react-dom_client.js?v=1d1ce612:10728
+renderRootSync @ react-dom_client.js?v=1d1ce612:10711
+performWorkOnRoot @ react-dom_client.js?v=1d1ce612:10330
+performWorkOnRootViaSchedulerTask @ react-dom_client.js?v=1d1ce612:11623
+performWorkUntilDeadline @ react-dom_client.js?v=1d1ce612:36
+<App>
+exports.jsxDEV @ react_jsx-dev-runtime.js?v=1d1ce612:250
+(anonymous) @ main.tsx:8
+useAuthWebSocket.ts:45 🔐 认证状态变化: {was: true, now: true, shouldConnect: true}
+AdminDashboard.tsx:53 AdminDashboard Debug: {user: 'admin@example.com', isAuthenticated: true, mapLoaded: false, mapError: false, wsStatus: 'reconnecting', …}
+AdminDashboard.tsx:155 WebSocket状态变化: reconnecting isConnected: false
+AdminDashboard.tsx:179 WebSocket正在重连...
+useDashboardData.ts:27 🔍 获取token详情: {exists: true, value: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwid…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', length: 199, isUndefinedString: false, isNull: false}
+useDashboardData.ts:45 ✅ WebSocket URL with token: ws://localhost:3000/ws/dashboard?token=TOKEN_HIDDEN
+useDashboardData.ts:131 WebSocket配置（带token）: {url: 'ws://localhost:3000/ws/dashboard?token=eyJhbGciOiJ…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', reconnect: true, reconnectInterval: 3000, maxReconnectAttempts: 5, heartbeatInterval: 30000}
+useDashboardData.ts:27 🔍 获取token详情: {exists: true, value: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwid…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', length: 199, isUndefinedString: false, isNull: false}
+useDashboardData.ts:45 ✅ WebSocket URL with token: ws://localhost:3000/ws/dashboard?token=TOKEN_HIDDEN
+useDashboardData.ts:131 WebSocket配置（带token）: {url: 'ws://localhost:3000/ws/dashboard?token=eyJhbGciOiJ…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', reconnect: true, reconnectInterval: 3000, maxReconnectAttempts: 5, heartbeatInterval: 30000}
+useAuthWebSocket.ts:25 🔐 useAuthWebSocket状态: {isAuthenticated: true, hasToken: true, hasValidToken: true, tokenValue: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwid…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', shouldConnect: true, …}
+useDashboardData.ts:27 🔍 获取token详情: {exists: true, value: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwid…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', length: 199, isUndefinedString: false, isNull: false}
+useDashboardData.ts:45 ✅ WebSocket URL with token: ws://localhost:3000/ws/dashboard?token=TOKEN_HIDDEN
+useDashboardData.ts:131 WebSocket配置（带token）: {url: 'ws://localhost:3000/ws/dashboard?token=eyJhbGciOiJ…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', reconnect: true, reconnectInterval: 3000, maxReconnectAttempts: 5, heartbeatInterval: 30000}
+useAuthWebSocket.ts:25 🔐 useAuthWebSocket状态: {isAuthenticated: true, hasToken: true, hasValidToken: true, tokenValue: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwid…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', shouldConnect: true, …}
+Navigation.tsx:33 🔍 Navigation组件用户信息: {isAuthenticated: true, user: {…}, username: 'admin@example.com', role: 'admin', id: 1, …}
+Navigation.tsx:33 🔍 Navigation组件用户信息: {isAuthenticated: true, user: {…}, username: 'admin@example.com', role: 'admin', id: 1, …}
+axios.ts:43 ✅ Axios响应拦截器: {status: 200, statusText: 'OK', url: '/api/dashboard', method: 'get', data: {…}}
+useDashboardData.ts:404 ✅ 初始数据获取成功: {overview: {…}, region_users: Array(5), age_risk: Array(5), region_risk: Array(5), map_data: Array(21), …}
+useWebSocket.ts:191 WebSocket 错误: Event {isTrusted: true, type: 'error', target: WebSocket, currentTarget: WebSocket, eventPhase: 2, …}
+overrideMethod @ hook.js:608
+wsRef.current.onerror @ useWebSocket.ts:191
+useDashboardData.ts:321 ❌ WebSocket 连接错误: Event {isTrusted: true, type: 'error', target: WebSocket, currentTarget: WebSocket, eventPhase: 2, …}
+overrideMethod @ hook.js:608
+(anonymous) @ useDashboardData.ts:321
+wsRef.current.onerror @ useWebSocket.ts:194
+useWebSocket.ts:160 WebSocket 连接已关闭 1006 
+useWebSocket.ts:174 准备重连，第 2 次尝试（关闭代码：1006）
+useAuthWebSocket.ts:63 🧹 useAuthWebSocket卸载，清理WebSocket
+useAuthWebSocket.ts:45 🔐 认证状态变化: {was: true, now: true, shouldConnect: true}
+AdminDashboard.tsx:53 AdminDashboard Debug: {user: 'admin@example.com', isAuthenticated: true, mapLoaded: false, mapError: false, wsStatus: 'disconnected', …}
+AdminDashboard.tsx:155 WebSocket状态变化: disconnected isConnected: false
+AdminDashboard.tsx:176 WebSocket连接状态: disconnected
+useDashboardData.ts:27 🔍 获取token详情: {exists: true, value: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwid…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', length: 199, isUndefinedString: false, isNull: false}
+useDashboardData.ts:45 ✅ WebSocket URL with token: ws://localhost:3000/ws/dashboard?token=TOKEN_HIDDEN
+useDashboardData.ts:131 WebSocket配置（带token）: {url: 'ws://localhost:3000/ws/dashboard?token=eyJhbGciOiJ…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', reconnect: true, reconnectInterval: 3000, maxReconnectAttempts: 5, heartbeatInterval: 30000}
+useDashboardData.ts:27 🔍 获取token详情: {exists: true, value: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwid…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', length: 199, isUndefinedString: false, isNull: false}
+useDashboardData.ts:45 ✅ WebSocket URL with token: ws://localhost:3000/ws/dashboard?token=TOKEN_HIDDEN
+useDashboardData.ts:131 WebSocket配置（带token）: {url: 'ws://localhost:3000/ws/dashboard?token=eyJhbGciOiJ…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', reconnect: true, reconnectInterval: 3000, maxReconnectAttempts: 5, heartbeatInterval: 30000}
+useAuthWebSocket.ts:25 🔐 useAuthWebSocket状态: {isAuthenticated: true, hasToken: true, hasValidToken: true, tokenValue: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwid…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', shouldConnect: true, …}
+useDashboardData.ts:27 🔍 获取token详情: {exists: true, value: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwid…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', length: 199, isUndefinedString: false, isNull: false}
+useDashboardData.ts:45 ✅ WebSocket URL with token: ws://localhost:3000/ws/dashboard?token=TOKEN_HIDDEN
+useDashboardData.ts:131 WebSocket配置（带token）: {url: 'ws://localhost:3000/ws/dashboard?token=eyJhbGciOiJ…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', reconnect: true, reconnectInterval: 3000, maxReconnectAttempts: 5, heartbeatInterval: 30000}
+useAuthWebSocket.ts:25 🔐 useAuthWebSocket状态: {isAuthenticated: true, hasToken: true, hasValidToken: true, tokenValue: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwid…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', shouldConnect: true, …}
+Navigation.tsx:33 🔍 Navigation组件用户信息: {isAuthenticated: true, user: {…}, username: 'admin@example.com', role: 'admin', id: 1, …}
+Navigation.tsx:33 🔍 Navigation组件用户信息: {isAuthenticated: true, user: {…}, username: 'admin@example.com', role: 'admin', id: 1, …}
+OptimizedChart.tsx:93 渲染图表: 📊 各地区用户分布
+OptimizedChart.tsx:93 渲染图表: 📊 各地区用户分布
+OptimizedChart.tsx:93 渲染图表: 📈 年龄风险分布
+OptimizedChart.tsx:93 渲染图表: 📈 年龄风险分布
+OptimizedChart.tsx:93 渲染图表: 📊 地区风险分布
+OptimizedChart.tsx:93 渲染图表: 📊 地区风险分布
+OptimizedChart.tsx:93 渲染图表: 📈 风险评分分布
+OptimizedChart.tsx:93 渲染图表: 📈 风险评分分布
+useAuthWebSocket.ts:63 🧹 useAuthWebSocket卸载，清理WebSocket
+useAuthWebSocket.ts:45 🔐 认证状态变化: {was: true, now: true, shouldConnect: true}
+axios.ts:43 ✅ Axios响应拦截器: {status: 200, statusText: 'OK', url: '/api/dashboard', method: 'get', data: {…}}
+useDashboardData.ts:404 ✅ 初始数据获取成功: {overview: {…}, region_users: Array(5), age_risk: Array(5), region_risk: Array(5), map_data: Array(21), …}
+useDashboardData.ts:27 🔍 获取token详情: {exists: true, value: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwid…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', length: 199, isUndefinedString: false, isNull: false}
+useDashboardData.ts:45 ✅ WebSocket URL with token: ws://localhost:3000/ws/dashboard?token=TOKEN_HIDDEN
+useDashboardData.ts:131 WebSocket配置（带token）: {url: 'ws://localhost:3000/ws/dashboard?token=eyJhbGciOiJ…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', reconnect: true, reconnectInterval: 3000, maxReconnectAttempts: 5, heartbeatInterval: 30000}
+useDashboardData.ts:27 🔍 获取token详情: {exists: true, value: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwid…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', length: 199, isUndefinedString: false, isNull: false}
+useDashboardData.ts:45 ✅ WebSocket URL with token: ws://localhost:3000/ws/dashboard?token=TOKEN_HIDDEN
+useDashboardData.ts:131 WebSocket配置（带token）: {url: 'ws://localhost:3000/ws/dashboard?token=eyJhbGciOiJ…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', reconnect: true, reconnectInterval: 3000, maxReconnectAttempts: 5, heartbeatInterval: 30000}
+useAuthWebSocket.ts:25 🔐 useAuthWebSocket状态: {isAuthenticated: true, hasToken: true, hasValidToken: true, tokenValue: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwid…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', shouldConnect: true, …}
+useDashboardData.ts:27 🔍 获取token详情: {exists: true, value: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwid…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', length: 199, isUndefinedString: false, isNull: false}
+useDashboardData.ts:45 ✅ WebSocket URL with token: ws://localhost:3000/ws/dashboard?token=TOKEN_HIDDEN
+useDashboardData.ts:131 WebSocket配置（带token）: {url: 'ws://localhost:3000/ws/dashboard?token=eyJhbGciOiJ…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', reconnect: true, reconnectInterval: 3000, maxReconnectAttempts: 5, heartbeatInterval: 30000}
+useAuthWebSocket.ts:25 🔐 useAuthWebSocket状态: {isAuthenticated: true, hasToken: true, hasValidToken: true, tokenValue: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwid…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', shouldConnect: true, …}
+Navigation.tsx:33 🔍 Navigation组件用户信息: {isAuthenticated: true, user: {…}, username: 'admin@example.com', role: 'admin', id: 1, …}
+Navigation.tsx:33 🔍 Navigation组件用户信息: {isAuthenticated: true, user: {…}, username: 'admin@example.com', role: 'admin', id: 1, …}
+OptimizedChart.tsx:93 渲染图表: 📊 各地区用户分布
+OptimizedChart.tsx:93 渲染图表: 📊 各地区用户分布
+OptimizedChart.tsx:93 渲染图表: 📈 年龄风险分布
+OptimizedChart.tsx:93 渲染图表: 📈 年龄风险分布
+OptimizedChart.tsx:93 渲染图表: 📊 地区风险分布
+OptimizedChart.tsx:93 渲染图表: 📊 地区风险分布
+OptimizedChart.tsx:93 渲染图表: 📈 风险评分分布
+OptimizedChart.tsx:93 渲染图表: 📈 风险评分分布
+AdminDashboard.tsx:103 开始加载四川地图数据...
+mapLoader.ts:46 正在加载阿里云DataV四川地图数据...
+useAuthWebSocket.ts:63 🧹 useAuthWebSocket卸载，清理WebSocket
+useAuthWebSocket.ts:45 🔐 认证状态变化: {was: true, now: true, shouldConnect: true}
+useDashboardData.ts:27 🔍 获取token详情: {exists: true, value: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwid…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', length: 199, isUndefinedString: false, isNull: false}
+useDashboardData.ts:45 ✅ WebSocket URL with token: ws://localhost:3000/ws/dashboard?token=TOKEN_HIDDEN
+useDashboardData.ts:131 WebSocket配置（带token）: {url: 'ws://localhost:3000/ws/dashboard?token=eyJhbGciOiJ…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', reconnect: true, reconnectInterval: 3000, maxReconnectAttempts: 5, heartbeatInterval: 30000}
+useDashboardData.ts:27 🔍 获取token详情: {exists: true, value: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwid…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', length: 199, isUndefinedString: false, isNull: false}
+useDashboardData.ts:45 ✅ WebSocket URL with token: ws://localhost:3000/ws/dashboard?token=TOKEN_HIDDEN
+useDashboardData.ts:131 WebSocket配置（带token）: {url: 'ws://localhost:3000/ws/dashboard?token=eyJhbGciOiJ…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', reconnect: true, reconnectInterval: 3000, maxReconnectAttempts: 5, heartbeatInterval: 30000}
+useAuthWebSocket.ts:25 🔐 useAuthWebSocket状态: {isAuthenticated: true, hasToken: true, hasValidToken: true, tokenValue: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwid…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', shouldConnect: true, …}
+useDashboardData.ts:27 🔍 获取token详情: {exists: true, value: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwid…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', length: 199, isUndefinedString: false, isNull: false}
+useDashboardData.ts:45 ✅ WebSocket URL with token: ws://localhost:3000/ws/dashboard?token=TOKEN_HIDDEN
+useDashboardData.ts:131 WebSocket配置（带token）: {url: 'ws://localhost:3000/ws/dashboard?token=eyJhbGciOiJ…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', reconnect: true, reconnectInterval: 3000, maxReconnectAttempts: 5, heartbeatInterval: 30000}
+useAuthWebSocket.ts:25 🔐 useAuthWebSocket状态: {isAuthenticated: true, hasToken: true, hasValidToken: true, tokenValue: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwid…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', shouldConnect: true, …}
+mapLoader.ts:33 地图 sichuan 加载成功
+mapLoader.ts:48 阿里云DataV地图数据加载成功
+AdminDashboard.tsx:109 四川地图数据加载成功
+useDashboardData.ts:27 🔍 获取token详情: {exists: true, value: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwid…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', length: 199, isUndefinedString: false, isNull: false}
+useDashboardData.ts:45 ✅ WebSocket URL with token: ws://localhost:3000/ws/dashboard?token=TOKEN_HIDDEN
+useDashboardData.ts:131 WebSocket配置（带token）: {url: 'ws://localhost:3000/ws/dashboard?token=eyJhbGciOiJ…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', reconnect: true, reconnectInterval: 3000, maxReconnectAttempts: 5, heartbeatInterval: 30000}
+useDashboardData.ts:27 🔍 获取token详情: {exists: true, value: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwid…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', length: 199, isUndefinedString: false, isNull: false}
+useDashboardData.ts:45 ✅ WebSocket URL with token: ws://localhost:3000/ws/dashboard?token=TOKEN_HIDDEN
+useDashboardData.ts:131 WebSocket配置（带token）: {url: 'ws://localhost:3000/ws/dashboard?token=eyJhbGciOiJ…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', reconnect: true, reconnectInterval: 3000, maxReconnectAttempts: 5, heartbeatInterval: 30000}
+useAuthWebSocket.ts:25 🔐 useAuthWebSocket状态: {isAuthenticated: true, hasToken: true, hasValidToken: true, tokenValue: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwid…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', shouldConnect: true, …}
+useDashboardData.ts:27 🔍 获取token详情: {exists: true, value: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwid…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', length: 199, isUndefinedString: false, isNull: false}
+useDashboardData.ts:45 ✅ WebSocket URL with token: ws://localhost:3000/ws/dashboard?token=TOKEN_HIDDEN
+useDashboardData.ts:131 WebSocket配置（带token）: {url: 'ws://localhost:3000/ws/dashboard?token=eyJhbGciOiJ…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', reconnect: true, reconnectInterval: 3000, maxReconnectAttempts: 5, heartbeatInterval: 30000}
+useAuthWebSocket.ts:25 🔐 useAuthWebSocket状态: {isAuthenticated: true, hasToken: true, hasValidToken: true, tokenValue: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwid…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', shouldConnect: true, …}
+Navigation.tsx:33 🔍 Navigation组件用户信息: {isAuthenticated: true, user: {…}, username: 'admin@example.com', role: 'admin', id: 1, …}
+Navigation.tsx:33 🔍 Navigation组件用户信息: {isAuthenticated: true, user: {…}, username: 'admin@example.com', role: 'admin', id: 1, …}
+OptimizedChart.tsx:93 渲染图表: 🗺️ 四川省健康风险分布图
+OptimizedChart.tsx:93 渲染图表: 🗺️ 四川省健康风险分布图
+OptimizedChart.tsx:200 图表 SichuanMap 渲染耗时: 500ms
+useAuthWebSocket.ts:63 🧹 useAuthWebSocket卸载，清理WebSocket
+useAuthWebSocket.ts:45 🔐 认证状态变化: {was: true, now: true, shouldConnect: true}
+AdminDashboard.tsx:53 AdminDashboard Debug: {user: 'admin@example.com', isAuthenticated: true, mapLoaded: true, mapError: false, wsStatus: 'disconnected', …}
+OptimizedChart.tsx:200 图表 SichuanMap 渲染耗时: 524ms
+useDashboardData.ts:27 🔍 获取token详情: {exists: true, value: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwid…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', length: 199, isUndefinedString: false, isNull: false}
+useDashboardData.ts:45 ✅ WebSocket URL with token: ws://localhost:3000/ws/dashboard?token=TOKEN_HIDDEN
+useDashboardData.ts:131 WebSocket配置（带token）: {url: 'ws://localhost:3000/ws/dashboard?token=eyJhbGciOiJ…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', reconnect: true, reconnectInterval: 3000, maxReconnectAttempts: 5, heartbeatInterval: 30000}
+useDashboardData.ts:27 🔍 获取token详情: {exists: true, value: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwid…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', length: 199, isUndefinedString: false, isNull: false}
+useDashboardData.ts:45 ✅ WebSocket URL with token: ws://localhost:3000/ws/dashboard?token=TOKEN_HIDDEN
+useDashboardData.ts:131 WebSocket配置（带token）: {url: 'ws://localhost:3000/ws/dashboard?token=eyJhbGciOiJ…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', reconnect: true, reconnectInterval: 3000, maxReconnectAttempts: 5, heartbeatInterval: 30000}
+useAuthWebSocket.ts:25 🔐 useAuthWebSocket状态: {isAuthenticated: true, hasToken: true, hasValidToken: true, tokenValue: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwid…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', shouldConnect: true, …}
+useDashboardData.ts:27 🔍 获取token详情: {exists: true, value: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwid…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', length: 199, isUndefinedString: false, isNull: false}
+useDashboardData.ts:45 ✅ WebSocket URL with token: ws://localhost:3000/ws/dashboard?token=TOKEN_HIDDEN
+useDashboardData.ts:131 WebSocket配置（带token）: {url: 'ws://localhost:3000/ws/dashboard?token=eyJhbGciOiJ…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', reconnect: true, reconnectInterval: 3000, maxReconnectAttempts: 5, heartbeatInterval: 30000}
+useAuthWebSocket.ts:25 🔐 useAuthWebSocket状态: {isAuthenticated: true, hasToken: true, hasValidToken: true, tokenValue: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwid…TgwfQ.wAK7x9vXdtZPL-1TgSlCYJ3eN3hHQWPdfXZq0JrmQQo', shouldConnect: true, …}
+AdminDashboard.tsx:892 鼠标悬停: 泸州市
+useDashboardData.ts:438 ⚠️ WebSocket连接失败，使用HTTP API获取数据
